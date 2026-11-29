@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <title>Elijah's Baptism · 08 December 2026</title>
+  <meta name="description" content="We're celebrating Elijah's baptism, and we'd love you to be there. Tuesday, 08 December 2026.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#ACC3DB">
+  <meta name="color-scheme" content="light">
+
+  <!-- Link previews (Messenger / Viber / WhatsApp). TODO: use your real domain. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Elijah's Baptism">
+  <meta property="og:title" content="Elijah's Baptism · 08 December 2026">
+  <meta property="og:description" content="We're celebrating Elijah's baptism, and we'd love you to be there.">
+  <meta property="og:image" content="https://your-invitation.vercel.app/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://your-invitation.vercel.app/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Elijah's Baptism · 08 December 2026">
+  <meta name="twitter:description" content="We're celebrating Elijah's baptism, and we'd love you to be there.">
+  <meta name="twitter:image" content="https://your-invitation.vercel.app/assets/og-image.jpg">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Discover the cover's small moon early: it was the LCP candidate when
+       injected by JavaScript. Replace this path if you rename the artwork. -->
+  <link rel="preload" as="image" href="assets/art/moon-stars.webp" fetchpriority="high">
+  <!-- The painted envelope surfaces are CSS backgrounds, so the browser only
+       discovers them after the stylesheet. Preloading keeps them out of the
+       LCP critical path. -->
+  <link rel="preload" as="image" href="assets/art/envelope-blue.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/art/envelope-pale.webp">
+  <!-- Three families: Fraunces (soft serif), Nunito (rounded body), Kalam (friendly accent). -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,50..100&family=Kalam:wght@400;700&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="is-locked">
+
+  <a class="skip-link" href="#main" data-copy="skipLink">Skip to the invitation</a>
+
+  <!-- ============================================================
+       1. ENVELOPE COVER
+       ============================================================ -->
+  <section class="cover" id="cover" aria-label="Invitation cover">
+    <div class="cover__art" aria-hidden="true">
+      <span class="cover__blob cover__blob--a"></span>
+      <span class="cover__blob cover__blob--b"></span>
+      <span class="cover__dot cover__dot--a"></span>
+      <span class="cover__dot cover__dot--b"></span>
+      <span class="art art--cover" data-art-slot="envelope"></span>
+    </div>
+
+    <div class="cover__inner">
+      <p class="cover__script" data-copy="coverScript">We saved you a seat</p>
+
+      <button class="envelope" id="openInvitation" type="button" aria-label="Open the invitation">
+        <span class="envelope__inside" aria-hidden="true">
+          <span class="envelope__back"></span>
+          <span class="envelope__card">
+            <span class="envelope__card-script" data-copy="envelopeCardScript">Our little one</span>
+            <span class="envelope__card-name" data-copy="babyName">Elijah Harper A. Andeza</span>
+            <span class="envelope__card-date" data-copy="coverDate">08 December 2026</span>
+          </span>
+          <span class="envelope__pocket"></span>
+          <span class="envelope__flap">
+            <span class="envelope__flap-face envelope__flap-face--front"></span>
+            <span class="envelope__flap-face envelope__flap-face--back"></span>
+          </span>
+          <span class="envelope__seal">
+            <span class="photo photo--seal" data-photo-slot="envelope"></span>
+          </span>
+          <span class="envelope__name" data-copy="babyName">Elijah Harper A. Andeza</span>
+          <span class="envelope__date" data-copy="coverDate">08 December 2026</span>
+        </span>
+      </button>
+
+      <p class="cover__prompt" data-copy="coverPrompt">Tap to open</p>
+      <p class="cover__hint" data-copy="coverHint">For Elijah's baptism</p>
+    </div>
+
+    <noscript>
+      <p class="cover__noscript" data-copy="noscript">This invitation needs JavaScript to open and to send your reply.</p>
+    </noscript>
+  </section>
+
+  <!-- ============================================================
+       THE INVITATION
+       ============================================================ -->
+  <div class="page" id="page" inert>
+
+    <p class="dev-banner" id="devBanner" hidden data-copy="mockBanner">Preview mode — replies are saved in this browser only.</p>
+
+    <!-- 2. HERO -->
+    <header class="hero" id="top">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <p class="script hero__script" data-copy="heroScript">Hello, little one</p>
+          <h1 class="hero__name" id="heroTitle" tabindex="-1" data-copy="babyName">Elijah Harper A. Andeza</h1>
+          <p class="hero__tagline" data-copy="heroTagline">We're celebrating Elijah's baptism, and we'd love you to be there.</p>
+
+          <p class="hero__date-pill">
+            <span class="hero__dot" aria-hidden="true"></span>
+            <span id="heroDate">Tuesday, 08 December 2026</span>
+            <span class="hero__sep" aria-hidden="true">·</span>
+            <span id="heroTime">3:00 PM</span>
+          </p>
+
+          <p class="hero__parents" data-copy="parentsLine">With love, Mark Anthony &amp; Grace Andeza</p>
+        </div>
+
+        <div class="hero__aside">
+          <div class="art art--hero" data-art-slot="hero" aria-hidden="true"></div>
+          <div class="photo photo--arch photo--frame hero__photo" data-photo-slot="hero"></div>
+          <p class="photo-caption hero__caption" data-copy="heroCaption">Our Elijah</p>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+
+      <!-- 3. COUNTDOWN -->
+      <section class="countdown section section--scallop" aria-labelledby="countdownTitle" data-reveal>
+        <div class="art art--countdown" data-art-slot="countdown" aria-hidden="true"></div>
+        <div class="wrap">
+          <h2 class="countdown__heading" id="countdownTitle" data-copy="countdownHeading">Counting the days until we celebrate</h2>
+
+          <div class="countdown__timer" id="countdown" role="timer" aria-live="off">
+            <div class="count count--warm">
+              <span class="count__num" data-unit="days">00</span>
+              <span class="count__label" data-copy="countdownUnits.days">Days</span>
+            </div>
+            <div class="count count--pale">
+              <span class="count__num" data-unit="hours">00</span>
+              <span class="count__label" data-copy="countdownUnits.hours">Hours</span>
+            </div>
+            <div class="count count--warm">
+              <span class="count__num" data-unit="minutes">00</span>
+              <span class="count__label" data-copy="countdownUnits.minutes">Minutes</span>
+            </div>
+            <div class="count count--pale">
+              <span class="count__num" data-unit="seconds">00</span>
+              <span class="count__label" data-copy="countdownUnits.seconds">Seconds</span>
+            </div>
+          </div>
+
+          <p class="countdown__past" id="countdownPast" hidden data-copy="countdownPast">Today is the day. Thank you for being part of it.</p>
+          <p class="sr-only" id="countdownSummary">Counting down to the baptism.</p>
+        </div>
+      </section>
+
+      <!-- 4. CEREMONY -->
+      <section class="ceremony section section--scallop" aria-labelledby="detailsTitle" data-reveal>
+        <div class="art art--ceremony" data-art-slot="ceremony" aria-hidden="true"></div>
+        <div class="wrap ceremony__grid">
+          <div class="ceremony__media">
+            <div class="photo photo--arch photo--frame ceremony__photo" data-photo-slot="ceremony"></div>
+            <p class="photo-caption" data-copy="ceremonyCaption">The church</p>
+          </div>
+
+          <div class="ceremony__body">
+            <h2 id="detailsTitle" data-copy="detailsHeading">Where we'll be</h2>
+
+            <div class="info-blocks">
+              <div class="info-block">
+                <p class="info-block__label" data-copy="dateLabel">When</p>
+                <p class="info-block__value" id="detailsDate">Tuesday, 08 December 2026</p>
+              </div>
+              <div class="info-block">
+                <p class="info-block__label" data-copy="timeLabel">Time</p>
+                <p class="info-block__value"><span id="detailsTime">3:00 PM</span></p>
+                <p class="info-block__fine" data-copy="event.timezoneLabel">Philippine Standard Time (GMT+8)</p>
+              </div>
+              <div class="info-block info-block--wide">
+                <p class="info-block__label" data-copy="ceremonyLabel">The church</p>
+                <p class="info-block__value" id="ceremonyVenue">The Chapel of the Good Shepherd</p>
+                <p class="info-block__fine" id="ceremonyAddress">18 Garden Row, Quezon City, Metro Manila</p>
+              </div>
+            </div>
+
+            <a class="button button--primary" id="detailsMaps" href="https://www.google.com/maps" target="_blank" rel="noopener" data-copy="directionsLabel">Get directions</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. RECEPTION -->
+      <section class="reception section section--scallop" aria-labelledby="receptionTitle" data-reveal>
+        <div class="art art--reception" data-art-slot="reception" aria-hidden="true"></div>
+        <div class="wrap reception__grid">
+          <div class="reception__head">
+            <h2 id="receptionTitle" data-copy="receptionHeading">Afterwards, come eat with us</h2>
+            <p class="reception__notes" id="receptionNotes">Come back to the house after the church. There will be a simple early supper, cake, and room to sit and catch up.</p>
+          </div>
+
+          <div class="reception__card">
+            <div class="reception__row">
+              <p class="reception__label" data-copy="receptionTimeLabel">Reception</p>
+              <p class="reception__value" id="receptionTime">5:30 in the afternoon</p>
+            </div>
+            <div class="reception__row">
+              <p class="reception__label" data-copy="receptionPlaceLabel">Where</p>
+              <p class="reception__value">
+                <span id="receptionVenue">The Andeza home</span>
+                <span class="reception__fine" id="receptionAddress">24 Camino Verde, Quezon City, Metro Manila</span>
+              </p>
+            </div>
+            <a class="button button--brown" id="receptionMaps" href="https://www.google.com/maps" target="_blank" rel="noopener" data-copy="receptionMapsLabel">Open in Maps</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. DRESS CODE -->
+      <section class="dress section section--scallop" aria-labelledby="dressTitle" data-reveal>
+        <div class="art art--dress" data-art-slot="dress" aria-hidden="true"></div>
+        <div class="wrap dress__grid">
+          <div class="dress__body">
+            <h2 id="dressTitle" data-copy="dressHeading">Wear your favorite shades of brown or blue</h2>
+            <p id="dressNote">Wear your favorite shades of brown or blue. Anything comfortable and a little soft is perfect.</p>
+          </div>
+          <div class="dress__swatches">
+            <p class="dress__caption" data-copy="dressNoteLabel">A little colour inspiration</p>
+            <ul class="swatches" id="dressSwatches" aria-label="Suggested colours" data-copy-label="swatchesLabel"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. GODPARENTS -->
+      <section class="godparents section section--scallop" id="godparents" aria-labelledby="godparentsTitle" data-reveal hidden>
+        <div class="wrap">
+          <div class="godparents__head">
+            <div class="godparents__head-text">
+              <h2 id="godparentsTitle" data-copy="godparentsHeading">Meet Elijah's godparents</h2>
+              <p class="godparents__intro" data-copy="godparentsIntro">These are the people who will promise to help guide Elijah as he grows. We are so glad he will have them.</p>
+            </div>
+            <div class="godparents__portrait">
+              <div class="photo photo--framed photo--frame" data-photo-slot="godparents"></div>
+              <p class="photo-caption" data-copy="godparentsPhotoCaption">Our boy</p>
+            </div>
+          </div>
+          <div class="godparents__groups" id="godparentGroups"></div>
+        </div>
+      </section>
+
+      <!-- 8. RSVP -->
+      <section class="rsvp section section--scallop" id="rsvp" aria-labelledby="rsvpTitle" data-reveal>
+        <div class="art art--rsvp" data-art-slot="rsvp" aria-hidden="true"></div>
+        <div class="wrap rsvp__grid">
+          <div class="rsvp__intro">
+            <h2 id="rsvpTitle" data-copy="rsvpHeading">Will you join us?</h2>
+            <p class="rsvp__lede" data-copy="rsvpIntro">Tell us if you can come and we'll save you a place. A reply by {deadline} helps us plan.</p>
+            <p class="rsvp__deadline" id="rsvpDeadlineNotice" hidden></p>
+
+            <div class="rsvp__photo-wrap">
+              <div class="photo photo--circle photo--frame rsvp__photo" data-photo-slot="rsvp"></div>
+            </div>
+          </div>
+
+          <div class="rsvp__panel">
+            <form class="rsvp-form" id="rsvpForm" novalidate>
+              <!-- Honeypot: hidden from people, tempting to bots. -->
+              <div class="hp" aria-hidden="true">
+                <label for="company">Company</label>
+                <input type="text" id="company" name="company" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="field">
+                <label for="fullName" data-copy="nameLabel">Your name</label>
+                <input id="fullName" name="fullName" type="text" autocomplete="name" enterkeyhint="next"
+                       placeholder="First and last name" required minlength="2" maxlength="80"
+                       aria-describedby="fullNameError">
+                <p class="field__error" id="fullNameError" hidden></p>
+              </div>
+
+              <fieldset class="field field--choices">
+                <legend data-copy="attendingLabel">Can you join us?</legend>
+                <div class="choices">
+                  <label class="choice">
+                    <input type="radio" name="attending" value="yes" required>
+                    <span class="choice__face">
+                      <span class="choice__mark" aria-hidden="true"></span>
+                      <span data-copy="attendingYes">Yes, I'll be there</span>
+                    </span>
+                  </label>
+                  <label class="choice">
+                    <input type="radio" name="attending" value="no">
+                    <span class="choice__face">
+                      <span class="choice__mark" aria-hidden="true"></span>
+                      <span data-copy="attendingNo">Sorry, I can't make it</span>
+                    </span>
+                  </label>
+                </div>
+                <p class="field__error" id="attendingError" hidden></p>
+              </fieldset>
+
+              <div class="field" id="guestsField" hidden>
+                <label for="guestCount" data-copy="guestsLabel">How many of you, including yourself?</label>
+                <input id="guestCount" name="guestCount" type="number" inputmode="numeric" min="1" max="10" step="1" value="1"
+                       autocomplete="off" aria-describedby="guestCountError">
+                <p class="field__error" id="guestCountError" hidden></p>
+              </div>
+
+              <div class="field">
+                <div class="field__label-row">
+                  <label for="message" data-copy="messageLabel">A note for the family (optional)</label>
+                  <span class="counter" id="messageCount" aria-hidden="true">0 / 500</span>
+                </div>
+                <textarea id="message" name="message" rows="3" maxlength="500"
+                          placeholder="Anything you'd like us to know…" aria-describedby="messageError"></textarea>
+                <p class="field__error" id="messageError" hidden></p>
+              </div>
+
+              <button class="button button--primary rsvp-form__submit" id="rsvpSubmit" type="submit">
+                <span id="rsvpSubmitLabel" data-copy="submitLabel">Send your reply</span>
+              </button>
+              <p class="form-status" id="rsvpStatus" role="status" aria-live="polite"></p>
+
+              <div class="form-error" id="rsvpError" hidden>
+                <p id="rsvpErrorText" data-copy="networkError">We couldn't reach the reply desk. Please check your connection and try again.</p>
+                <button class="button button--quiet" id="rsvpRetry" type="button" data-copy="retryLabel">Try again</button>
+              </div>
+            </form>
+
+            <div class="rsvp-done" id="rsvpDone" hidden>
+              <h3 id="rsvpDoneTitle">Thank you.</h3>
+              <p id="rsvpDoneBody"></p>
+              <p class="rsvp-done__note" id="rsvpDoneNote" hidden></p>
+              <button class="text-link" id="giftOptIn" type="button" hidden data-copy="giftOptIn">I'd still like to send a gift</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. GIFT REGISTRY (gated by RSVP) -->
+      <section class="registry section section--scallop" id="registry" aria-labelledby="registryTitle" data-reveal hidden>
+        <div class="art art--registry" data-art-slot="registry" aria-hidden="true"></div>
+        <div class="wrap">
+          <header class="registry__head">
+            <h2 id="registryTitle" data-copy="registryHeading">A little something for Elijah</h2>
+            <p class="registry__intro" data-copy="registryIntro">If you'd like to give Elijah something, here are some ideas. Please don't feel you have to — coming is plenty.</p>
+          </header>
+
+          <ul class="gift-list" id="giftList" aria-busy="true"></ul>
+          <p class="registry__status" id="registryStatus" role="status" aria-live="polite"></p>
+
+          <div class="registry__foot">
+            <p class="registry__note" data-copy="registryNote"></p>
+            <button class="text-link" id="refreshCounts" type="button" data-copy="refreshLabel">Refresh availability</button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 10. FOOTER -->
+    <footer class="footer">
+      <div class="art art--footer" data-art-slot="footer" aria-hidden="true"></div>
+      <div class="wrap footer__inner">
+        <div class="footer__text">
+          <p class="footer__thanks" data-copy="footerThanks">Thank you for being part of Elijah's day — for the prayers, the company, and the love you have already given him.</p>
+          <p class="script footer__script" data-copy="footerScript">With love, the Andeza family</p>
+          <p class="footer__small" data-copy="footerSmall">Elijah Harper A. Andeza · Baptism · 2026</p>
+        </div>
+        <div class="footer__photo-wrap">
+          <div class="photo photo--arch footer__photo" data-photo-slot="footer"></div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Persistent music control (hidden when no music is configured) -->
+  <button class="sound" id="soundToggle" type="button" aria-pressed="true" aria-label="Mute music" hidden>
+    <svg class="sound__on" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M4 9h4l5-4v14l-5-4H4V9Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+    </svg>
+    <svg class="sound__off" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M4 9h4l5-4v14l-5-4H4V9Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M17 9.5l5 5m0-5l-5 5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+    </svg>
+  </button>
+
+  <!-- Reservation confirmation -->
+  <dialog class="dialog" id="reserveDialog" aria-labelledby="dialogTitle">
+    <div class="dialog__inner" id="dialogInner">
+      <button class="dialog__close" id="dialogClose" type="button" aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+      <p class="pill dialog__eyebrow" id="dialogEyebrow" data-copy="dialogEyebrow">One more thing</p>
+      <h2 id="dialogTitle" data-copy="dialogTitle">Reserve this gift?</h2>
+      <p class="dialog__gift" id="dialogGift"></p>
+      <p class="dialog__body" id="dialogBody"></p>
+      <p class="dialog__status form-status" id="dialogStatus" role="status" aria-live="polite"></p>
+      <div class="dialog__actions" id="dialogActions">
+        <button class="button button--quiet" id="dialogCancel" type="button" data-copy="dialogCancel">Not yet</button>
+        <button class="button button--primary" id="dialogConfirm" type="button">
+          <span id="dialogConfirmLabel" data-copy="dialogConfirm">Yes, reserve it</span>
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

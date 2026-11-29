@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="A crescent moon and a small star">
+  <rect width="64" height="64" rx="18" fill="#ACC3DB"/>
+  <mask id="crescent">
+    <rect width="64" height="64" fill="#fff"/>
+    <circle cx="42" cy="24" r="16" fill="#000"/>
+  </mask>
+  <circle cx="32" cy="34" r="16" fill="#24334C" mask="url(#crescent)"/>
+  <path d="M46 43.5l1.6 4.2 4.4.3-3.4 2.8 1.1 4.2-3.7-2.5-3.7 2.5 1.1-4.2-3.4-2.8 4.4-.3 1.6-4.2Z" fill="#BF9669"/>
+</svg>
