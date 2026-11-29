@@ -42,7 +42,7 @@ window.INVITATION_CONFIG = {
      3. RECEPTION
      --------------------------------------------------------------------- */
   reception: {
-    venue: "The Aldave Residences", // TODO
+    venue: "The Aldave-Andeza Residences", // TODO
     address: "1 Diego Silang, T.S. Cruz Subd., Novaliches, Quezon City", // TODO
     time: "12:00 in the afternoon", // TODO
     notes:
@@ -89,7 +89,10 @@ window.INVITATION_CONFIG = {
     { name: "Jofel Bote", role: "Ninong" },
     { name: "Ptr. Jeremias Reyes", role: "Ninong" },
     { name: "Jeffrey Kuizon", role: "Ninong" },
+    { name: "Lyndon Keith Adona", role: "Ninong" },
     { name: "Mike Mangrobang", role: "Ninong" },
+    { name: "Lindy Ann Adona", role: "Ninang" },
+    { name: "Ella Joy Veronique Adona", role: "Ninang" }
   ],
 
   /* ---------------------------------------------------------------------
@@ -169,8 +172,6 @@ window.INVITATION_CONFIG = {
     {
       slot: "footer",
       src: "assets/photos/baby-05.png",
-      srcset:
-        "assets/photos/baby-05-900.webp 900w",
       sizes: "(min-width: 900px) 18rem, 50vw",
       width: 1368,
       height: 912,
@@ -225,35 +226,35 @@ window.INVITATION_CONFIG = {
     {
       id: "tape-large",
       name: "EQ/Moosegear Tape (Large)",
-      note: "Muslin in pale blue and white, for the first few months.",
+      note: "Large-size diapers for the growing months ahead. He goes through a lot of these!",
       type: "item",
       maxReservations: 3,
     },
     {
       id: "water-wipes",
       name: "EQ Water Wipes",
-      note: "Two or three board books you loved as a child.",
+      note: "Gentle, soft wipes for his sensitive skin, and we'll use plenty.",
       type: "item",
       maxReservations: 3,
     },
     {
       id: "barrier-cream",
       name: "Mustela 123 Vitamin Barrier Cream",
-      note: "Something light enough for Manila evenings.",
+      note: "A soothing cream that keeps his little bottom happy and protected",
       type: "item",
       maxReservations: 3,
     },
     {
       id: "baby-wash",
       name: "Cetaphil Baby Wash & Shampoo",
-      note: "A soft towel, a comb, and a gentle wash.",
+      note: "Mild, tear-free bath time, from head to toe.",
       type: "item",
       maxReservations: 3,
     },
     {
       id: "money",
       name: "Monetary gifts",
-      note: "No amount is expected; a note in your card is just as dear.",
+      note: "No amount is expected. Whatever you give will go toward Elijah's needs, and a note in your card is just as dear.",
       type: "money",
       maxReservations: null,
     },
@@ -311,7 +312,7 @@ window.INVITATION_CONFIG = {
     swatchesLabel: "Suggested colours",
 
     // Hero
-    heroScript: "Hello, little one",
+    heroScript: "Come celebrate with us!",
     heroCaption: "Our Elijah",
     heroDateLabel: "Save the date",
 
@@ -384,7 +385,7 @@ window.INVITATION_CONFIG = {
     registryIntro:
       "If you'd like to give Elijah something, here are some ideas. Please don't feel you have to — coming is plenty.",
     registryNote:
-      "No payment details are needed here. Choosing a gift simply lets us know it's on its way.",
+      "",
     refreshLabel: "Refresh availability",
     reserveLabel: "Choose this gift",
     reservedLabel: "Reserved — thank you",
