@@ -289,8 +289,8 @@ window.INVITATION_CONFIG = {
     title: "Elijah's Baptism · 08 December 2026",
     description:
       "We're celebrating Elijah's baptism, and we'd love you to be there.",
-    image: "https://your-invitation.vercel.app/assets/og-image.jpg", // TODO real domain
-    url: "https://your-invitation.vercel.app/", // TODO real domain
+    image: "https://elijah-baptism.vercel.app/assets/og-image.jpg",
+    url: "https://elijah-baptism.vercel.app/",
   },
 
   /* ---------------------------------------------------------------------
