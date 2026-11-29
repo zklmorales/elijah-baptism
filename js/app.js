@@ -786,6 +786,8 @@
         avail.appendChild(document.createTextNode(COPY.moneyAvailableLabel));
       } else if (claimed) {
         avail.textContent = COPY.claimedLabel;
+      } else if (limit == null) {
+        avail.textContent = COPY.unlimitedLabel;
       } else if (left === 1) {
         avail.textContent = COPY.lastOneLabel;
       } else {

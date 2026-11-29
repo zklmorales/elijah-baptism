@@ -353,7 +353,8 @@ button in the corner. Leave `src` empty to hide it completely.
 ```
 
 - `item` gifts can be reserved by up to `maxReservations` different guests.
-  After that the card shows **Fully claimed**.
+  After that the card shows **Fully claimed**. Set `maxReservations: null` for
+  an unlimited number of guests; the card then shows **Available to reserve**.
 - `money` gifts have `maxReservations: null` and unlimited reservations. They
   use a distinct sand card. **No bank or payment details are ever shown.**
 - `id` must be unique, lowercase, and use letters/numbers/hyphens.
@@ -366,10 +367,10 @@ trusted with limits:
 
 ```js
 var GIFTS = {
-  "tape-large": { name: "EQ/Moosegear Tape (Large)", max: 3 },
-  "water-wipes": { name: "EQ Water Wipes", max: 3 },
-  "barrier-cream": { name: "Mustela 123 Vitamin Barrier Cream", max: 3 },
-  "baby-wash": { name: "Cetaphil Baby Wash & Shampoo", max: 3 },
+  "tape-large": { name: "EQ/Moosegear Tape (Large)", max: null },
+  "water-wipes": { name: "EQ Water Wipes", max: null },
+  "barrier-cream": { name: "Mustela 123 Vitamin Barrier Cream", max: null },
+  "baby-wash": { name: "Cetaphil Baby Wash & Shampoo", max: null },
   "money": { name: "Monetary gifts", max: null }
 };
 ```

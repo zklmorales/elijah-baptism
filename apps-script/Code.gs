@@ -25,10 +25,10 @@ var MAX_GUESTS = 10; // keep in sync with config.rsvp.maxGuestsPerRsvp
  * max: null means unlimited reservations (monetary gifts).
  */
 var GIFTS = {
-  "tape-large": { name: "EQ/Moosegear Tape (Large)", max: 3 },
-  "water-wipes": { name: "EQ Water Wipes", max: 3 },
-  "barrier-cream": { name: "Mustela 123 Vitamin Barrier Cream", max: 3 },
-  "baby-wash": { name: "Cetaphil Baby Wash & Shampoo", max: 3 },
+  "tape-large": { name: "EQ/Moosegear Tape (Large)", max: null },
+  "water-wipes": { name: "EQ Water Wipes", max: null },
+  "barrier-cream": { name: "Mustela 123 Vitamin Barrier Cream", max: null },
+  "baby-wash": { name: "Cetaphil Baby Wash & Shampoo", max: null },
   "money": { name: "Monetary gifts", max: null }
 };
 

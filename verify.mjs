@@ -145,64 +145,6 @@ await evaluate(`(() => {
 await sleep(1600);
 console.log('duplicate', await evaluate(`({doneHidden: document.querySelector('#rsvpDone').hidden, thanks: document.querySelector('#rsvpDoneTitle').textContent, note: document.querySelector('#rsvpDoneNote').textContent, noteHidden: document.querySelector('#rsvpDoneNote').hidden, regHidden: document.querySelector('#registry').hidden})`));
 
-// Unique name with the last item slots: simulate cap by seeding mock reservations
-console.log('capTest', await evaluate(`(async () => {
-  const KEYS = 'elijahBaptism.mock.reservations.v1';
-  const gift = window.INVITATION_CONFIG.gifts.find(g => g.type === 'item' && g.maxReservations);
-  const rows = [];
-  for (let i = 0; i < gift.maxReservations - 1; i++) rows.push({ giftId: gift.id, giftName: gift.name, guestName: 'Seed ' + i });
-  localStorage.setItem(KEYS, JSON.stringify(rows));
-  return rows.length;
-})()`, true));
-await goto();
-await openCover();
-await evaluate(`(() => {
-  const n = document.querySelector('#fullName'); n.value = 'Cap Tester'; n.dispatchEvent(new Event('input',{bubbles:true}));
-  document.querySelector('input[name="attending"][value="yes"]').click();
-  document.querySelector('#rsvpForm').requestSubmit();
-  return true;
-})()`);
-await sleep(1600);
-await scrollTo('#registry');
-console.log('lastSlot', await evaluate(`(() => {
-  const gift = window.INVITATION_CONFIG.gifts.find(g => g.type === 'item' && g.maxReservations);
-  const row = Array.from(document.querySelectorAll('#giftList .gift')).find(li => li.dataset.giftId === gift.id);
-  return row ? row.innerText.replace(/\\n+/g, ' | ') : 'missing';
-})()`));
-// Reserve the last slot via the UI
-await evaluate(`(() => {
-  const gift = window.INVITATION_CONFIG.gifts.find(g => g.type === 'item' && g.maxReservations);
-  const row = Array.from(document.querySelectorAll('#giftList .gift')).find(li => li.dataset.giftId === gift.id);
-  row.querySelector('button').click();
-})()`);
-await sleep(300);
-await evaluate(`document.querySelector('#dialogConfirm').click()`);
-await sleep(1500);
-await evaluate(`document.querySelector('#dialogClose').click()`);
-await sleep(500);
-console.log('afterLastSlot', await evaluate(`(() => {
-  const gift = window.INVITATION_CONFIG.gifts.find(g => g.type === 'item' && g.maxReservations);
-  const row = Array.from(document.querySelectorAll('#giftList .gift')).find(li => li.dataset.giftId === gift.id);
-  return row.innerText.replace(/\\n+/g, ' | ');
-})()`));
-// Now seed to full and check the claimed state
-await evaluate(`(() => {
-  const rows = JSON.parse(localStorage.getItem('elijahBaptism.mock.reservations.v1'));
-  const gift = window.INVITATION_CONFIG.gifts.find(g => g.type === 'item' && g.maxReservations);
-  rows.push({ giftId: gift.id, giftName: gift.name, guestName: 'Cap Tester' });
-  while (rows.filter(r => r.giftId === gift.id).length < gift.maxReservations) rows.push({ giftId: gift.id, giftName: gift.name, guestName: 'Extra ' + rows.length });
-  localStorage.setItem('elijahBaptism.mock.reservations.v1', JSON.stringify(rows));
-  document.querySelector('#refreshCounts').click();
-})()`);
-await sleep(1200);
-console.log('fullState', await evaluate(`(() => {
-  const gift = window.INVITATION_CONFIG.gifts.find(g => g.type === 'item' && g.maxReservations);
-  const row = Array.from(document.querySelectorAll('#giftList .gift')).find(li => li.dataset.giftId === gift.id);
-  const button = row.querySelector('button');
-  return { text: row.innerText.replace(/\\n+/g, ' | '), disabled: button ? button.disabled : 'already reserved (no button)' };
-})()`));
-await shot('07b-claimed-390');
-
 // Width sweep
 const widths = [320, 360, 390, 430, 768, 1024, 1280, 1440];
 for (const w of widths) {

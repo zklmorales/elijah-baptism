@@ -57,7 +57,7 @@ window.INVITATION_CONFIG = {
      --------------------------------------------------------------------- */
   dressCode: {
     note:
-      "Wear your favorite shades of brown or blue. Anything comfortable and a little soft is perfect.",
+      "Wear whichever shades you love most. Anything comfortable and a little soft is perfect.",
     swatches: [
       { name: "Steel blue", hex: "#88A8CC" },
       { name: "Pale blue", hex: "#ACC3DB" },
@@ -92,7 +92,7 @@ window.INVITATION_CONFIG = {
     { name: "Lyndon Keith Adona", role: "Ninong" },
     { name: "Mike Mangrobang", role: "Ninong" },
     { name: "Lindy Ann Adona", role: "Ninang" },
-    { name: "Ella Joy Veronique Adona", role: "Ninang" }
+    { name: "Ella Joy Adona", role: "Ninang" }
   ],
 
   /* ---------------------------------------------------------------------
@@ -217,7 +217,8 @@ window.INVITATION_CONFIG = {
 
   /* ---------------------------------------------------------------------
      9. GIFTS
-     type: "item"  -> reservable by up to `maxReservations` different guests
+     type: "item"  -> reservable by up to `maxReservations` different guests;
+                      set maxReservations to null for unlimited reservations
      type: "money" -> unlimited reservations, maxReservations must be null
      IMPORTANT: after editing, update the GIFTS constant in
      apps-script/Code.gs to match. The server is the source of truth.
@@ -228,28 +229,28 @@ window.INVITATION_CONFIG = {
       name: "EQ/Moosegear Tape (Large)",
       note: "Large-size diapers for the growing months ahead. He goes through a lot of these!",
       type: "item",
-      maxReservations: 3,
+      maxReservations: null,
     },
     {
       id: "water-wipes",
       name: "EQ Water Wipes",
       note: "Gentle, soft wipes for his sensitive skin, and we'll use plenty.",
       type: "item",
-      maxReservations: 3,
+      maxReservations: null,
     },
     {
       id: "barrier-cream",
       name: "Mustela 123 Vitamin Barrier Cream",
       note: "A soothing cream that keeps his little bottom happy and protected",
       type: "item",
-      maxReservations: 3,
+      maxReservations: null,
     },
     {
       id: "baby-wash",
       name: "Cetaphil Baby Wash & Shampoo",
       note: "Mild, tear-free bath time, from head to toe.",
       type: "item",
-      maxReservations: 3,
+      maxReservations: null,
     },
     {
       id: "money",
@@ -278,7 +279,7 @@ window.INVITATION_CONFIG = {
      are stored in the guest's own browser (localStorage) and a small
      "Preview mode" banner appears. Perfect for testing the whole flow.
      --------------------------------------------------------------------- */
-  backendUrl: "https://script.google.com/macros/s/AKfycbyF5Vre07xyZnTQAHpesTyt0iKYrVUNytTTibmNBlgp6RjTUM0f3INTsv6ugg9gGGg99g/exec", // TODO e.g. "https://script.google.com/macros/s/AKfy.../exec"
+  backendUrl: "https://script.google.com/macros/s/AKfycbwQbOISpbYvgl3OYSvpUFYWjDA8G3Iq3PqCj-BGRknSBuoy6cpmcWqUfo7s7dGr7xZdBQ/exec", // TODO e.g. "https://script.google.com/macros/s/AKfy.../exec"
 
   /* ---------------------------------------------------------------------
      12. LINK PREVIEWS (Messenger, Viber, WhatsApp)
@@ -391,6 +392,7 @@ window.INVITATION_CONFIG = {
     reservedLabel: "Reserved — thank you",
     claimedLabel: "Fully claimed",
     availableLabel: "{left} of {total} still available",
+    unlimitedLabel: "Available to reserve",
     lastOneLabel: "One left",
     moneyAvailableLabel: "Any amount welcome",
     moneyTag: "A monetary gift",
