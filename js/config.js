@@ -77,7 +77,7 @@ window.INVITATION_CONFIG = {
   godparents: [
     { name: "Louis Ambalneg", role: "Ninong" }, // TODO
     { name: "Rachelle Ann Dalde", role: "Ninang" },
-    { name: "Nero Joachim", role: "Ninong" },
+    { name: "Ace Angeles", role: "Ninong" },
     { name: "Nicole Agtarap", role: "Ninang" },
     { name: "Edgardo Mamaril", role: "Ninong" },
     { name: "Rachel Banzal", role: "Ninang" },
